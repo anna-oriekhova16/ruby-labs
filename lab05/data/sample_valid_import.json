@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-10-10",
+    "amount_kopecks": 25000,
+    "category": "entertainment",
+    "description": "Квиток у кінотеатр"
+  },
+  {
+    "date": "2026-10-11",
+    "amount_kopecks": 9500,
+    "category": "other",
+    "description": "Канцелярські дрібниці"
+  }
+]

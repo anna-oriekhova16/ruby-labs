@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-10-12",
+    "amount_kopecks": 12000,
+    "category": "food",
+    "description": "Коректний запис"
+  },
+  {
+    "date": "2026-02-30",
+    "amount_kopecks": -500,
+    "category": "unknown",
+    "description": ""
+  }
+]

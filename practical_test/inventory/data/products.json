@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Зошит 48 аркушів",
+    "price_kopecks": 3250,
+    "quantity": 6
+  },
+  {
+    "name": "Ручка гелева",
+    "price_kopecks": 1800,
+    "quantity": 4
+  },
+  {
+    "name": "Маркер текстовий",
+    "price_kopecks": 2400,
+    "quantity": 3
+  }
+]

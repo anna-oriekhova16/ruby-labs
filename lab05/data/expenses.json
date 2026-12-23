@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "date": "2026-10-03",
+    "amount_kopecks": 18550,
+    "category": "food",
+    "description": "Обід у їдальні та кава"
+  },
+  {
+    "id": 2,
+    "date": "2026-10-04",
+    "amount_kopecks": 6000,
+    "category": "transport",
+    "description": "Проїзд у міському транспорті"
+  },
+  {
+    "id": 3,
+    "date": "2026-10-06",
+    "amount_kopecks": 42000,
+    "category": "study",
+    "description": "Посібник з програмування"
+  }
+]
